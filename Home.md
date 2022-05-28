@@ -7,3 +7,5 @@ Then to create an event hub to handle specific call types for diff agent types.
 Then to create lightweight builders for specific jobs.
 
 Finally to allow custom images.
+
+Possible polyglot forms
